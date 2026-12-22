@@ -1,8 +1,8 @@
 ﻿"""Cliente JSON-RPC mínimo para Odoo con escritura bloqueada por defecto.
 
 Uso:
-  python odoo_rpc.py --base it --clave RUTA_CLAVE MODELO METODO 'ARGS_JSON' ['KWARGS_JSON']
-  python odoo_rpc.py --url https://x.dev.odoo.com --db x --uid 6 --clave RUTA ...
+  python odoo_rpc.py --base mi_base --clave RUTA_CLAVE MODELO METODO 'ARGS_JSON' ['KWARGS_JSON']
+  python odoo_rpc.py --url https://tu.odoo.com --db tu_base --uid 2 --clave RUTA ...
 
 La clave se lee de un archivo (o de la variable de entorno ODOO_CLAVE) y nunca se imprime.
 Los métodos de escritura se rechazan salvo --permitir-escritura.
